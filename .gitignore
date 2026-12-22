@@ -1,15 +1,33 @@
+# Environment & secrets
 .env
 .env.*
 !.env.example
+
+# Python
 .venv/
 venv/
-data/
+env/
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
 node_modules/
 dist/
-*.log
-.DS_Store
+npm-debug.log*
+
+# Local runtime data & SQLite files
+data/
+*.db
 *.db-wal
 *.db-shm
+*.sqlite*
+
+# Logs & OS / IDE files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
