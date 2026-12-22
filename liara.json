@@ -1,0 +1,20 @@
+{
+  "platform": "docker",
+  "port": 8000,
+  "build": {
+    "location": "germany"
+  },
+  "disks": [
+    {
+      "name": "data",
+      "mountTo": "/app/data"
+    }
+  ],
+  "healthCheck": {
+    "command": "CMD python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)\" || exit 1",
+    "interval": 30,
+    "timeout": 15,
+    "retries": 3,
+    "startPeriod": 20
+  }
+}

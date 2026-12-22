@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Codal SMS Hub",
+  "description": "سامانه اطلاع‌رسانی کدال آماده استقرار روی لیارا (FastAPI + React + Docker).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
